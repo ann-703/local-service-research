@@ -1,0 +1,26 @@
+{
+  "skill_name": "local-service-research",
+  "evals": [
+    {
+      "id": 0,
+      "name": "find-and-compare-massage",
+      "prompt": "Find me a couple of well-reviewed massage places in downtown Kirkland WA and tell me which one I should go to.",
+      "expected_output": "A shortlist of real Kirkland massage businesses, a structured note per place (ratings with counts, pricing, pros, cons, verdict), and a comparison report. Should cite sources and pick one.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "vet-single-category-pricing",
+      "prompt": "I'm choosing a vet near Ballard in Seattle. Find me two or three well-rated options, include pricing if you can, and pick one.",
+      "expected_output": "2-3 real Ballard-area vets researched, ratings with counts, pricing where findable (or honest note that it's not), a comparison, and a recommendation.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "vet-single-place-yes-no",
+      "prompt": "Is there a good, well-reviewed plumber in Bellevue WA? I've got a leaky faucet and want someone reliable.",
+      "expected_output": "Real Bellevue plumber(s) researched with ratings/counts, red flags surfaced (licensing/billing), pricing or honest note, and a clear go/skip recommendation.",
+      "files": []
+    }
+  ]
+}
