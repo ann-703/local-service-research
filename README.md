@@ -33,7 +33,7 @@ This is a [Claude Skill](https://docs.claude.com/en/docs/claude-code/skills).
 **Claude Code (CLI / desktop):**
 
 ```bash
-git clone https://github.com/ann-703/-local-service-research.git \
+git clone https://github.com/ann-703/local-service-research.git \
   ~/.claude/skills/local-service-research
 ```
 
